@@ -208,7 +208,7 @@ else:
 
         with right_col:
             with st.container(border=True):
-                st.subheader("📊 Analisis Kepatuhan APD")
+                st.subheader("Analisis Kepatuhan APD")
 
                 if not frame_stats:
                     st.info("Tidak ada frame yang berhasil dianalisis.")

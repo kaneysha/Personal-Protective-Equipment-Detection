@@ -204,14 +204,6 @@ def process_image_path(image_path, person_model, ppe_model, required_items=None)
 # VIDEO
 def process_video(video_path, person_model, ppe_model, output_path,
                    frame_skip=None, max_frames=None, progress_callback=None):
-    """
-    Memproses video: inference dijalankan tiap `frame_skip` frame (untuk performa),
-    frame di antaranya memakai anotasi terakhir yang diketahui supaya video tetap mulus.
-
-    Return: dict berisi:
-      - output_path
-      - frame_stats: list of {frame_idx, timestamp_sec, summary, table_rows}
-    """
     frame_skip = frame_skip or config.VIDEO_FRAME_SKIP
     max_frames = max_frames or config.MAX_VIDEO_FRAMES_FOR_STATS
 
